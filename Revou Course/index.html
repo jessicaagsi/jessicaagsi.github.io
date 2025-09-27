@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <img id="logo" src="Logo-RevoU-5.png" alt="RevoU Logo" width="50">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#profile">Our Profile</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#message">Message Us</a></li>
+    </ul>
+  </nav>
+
+  <header id="home">
+   <h1 id="welcomeMessage"></h1>
+    <p>This is my first website</p>
+    <div>
+      <img src="Company Profile.png" alt="Hero Image" width="1366" height="578">
+    </div>
+  </header>
+
+  <section id="profile">
+    <h2>Our Headquarter</h2>
+    <div>
+      <div>
+        <img src="circle.webp" alt="Jakarta" width="100" height="100">
+        <p>Jakarta</p>
+      </div>
+      <div>
+        <img src="circle.webp" alt="Bandung" width="100" height="100">
+        <p>Bandung</p>
+      </div>
+      <div>
+        <img src="circle.webp" alt="Surabaya" width="100" height="100">
+        <p>Surabaya</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="message">
+    <h2 id="h2message">Message Us</h2>
+    <form id="messageForm">
+      <label>Nama:</label>
+      <input type="text" name="name" required><br><br>
+
+      <label>Tanggal Lahir:</label>
+      <input type="date" name="date" required><br><br>
+
+      <label>Jenis Kelamin:</label>
+      <input type="radio" name="gender" value="Laki-Laki"> Laki-Laki
+      <input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+
+      <label>Pesan:</label>
+      <textarea name="pesan" required></textarea><br><br>
+      <button type="submit">Submit</button>
+    </form>
+
+      <div id="outputBox">
+    <h3>Output:</h3>
+    <p id="outName"></p>
+    <p id="outDate"></p>
+    <p id="outGender"></p>
+    <p id="outPesan"></p>
+  </div>
+  </section>
+
+  <footer>
+    <p>Created by Jessie</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
